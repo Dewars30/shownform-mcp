@@ -1,0 +1,33 @@
+{
+  "spec": "shownform-key-history/1",
+  "tenantId": "01JZZZZZZZZZZZZZZZZZZZZA01",
+  "keys": [
+    {
+      "keyId": "sfk_b9fcb06096b1ede5",
+      "alg": "Ed25519",
+      "publicKey": "adc46d2fe537914da6a947d8649b9e10223117018ed5ad71dfb07051b504e70f",
+      "validFrom": "2026-01-01T00:00:00.000Z",
+      "validTo": "2026-01-10T00:00:00.000Z",
+      "revokedAt": null,
+      "revocationNote": null
+    },
+    {
+      "keyId": "sfk_3448c7363b4e048b",
+      "alg": "Ed25519",
+      "publicKey": "a0aa445ce4bda5904b451891ee2e56b95515b4d9c29684c7355e6b2eda6e82ff",
+      "validFrom": "2026-01-05T00:00:00.000Z",
+      "validTo": null,
+      "revokedAt": "2026-01-12T00:00:00.000Z",
+      "revocationNote": "test fixture revocation"
+    },
+    {
+      "keyId": "sfk_98ff526191c2b5d8",
+      "alg": "Ed25519",
+      "publicKey": "e8e936510405527480edbf353bfb91dce2a4bdb5aa94ba62e663973895eb8555",
+      "validFrom": "2026-01-10T00:00:00.000Z",
+      "validTo": null,
+      "revokedAt": null,
+      "revocationNote": null
+    }
+  ]
+}

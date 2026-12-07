@@ -1,0 +1,11 @@
+title = "shownform-mcp gitleaks config"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Public test vectors only: sample receipts and public keys. Private keys never belong in the repo."
+paths = [
+  '''test/fixtures/.*\.json''',
+  '''package-lock\.json''',
+]

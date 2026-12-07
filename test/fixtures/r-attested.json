@@ -1,0 +1,33 @@
+{
+  "spec": "shownform-receipt/1",
+  "receiptId": "01JZZZZZZZZZZZZZZZZZZZZR50",
+  "submissionId": "01JZZZZZZZZZZZZZZZZZZZZS50",
+  "formId": "01JZZZZZZZZZZZZZZZZZZZZF01",
+  "tenantId": "01JZZZZZZZZZZZZZZZZZZZZA01",
+  "receivedAt": "2026-01-15T12:00:01.000Z",
+  "actor": {
+    "type": "ai",
+    "channel": "api",
+    "id": "sfa_a1b2c3d4",
+    "attestation": {
+      "method": "http-message-signatures",
+      "keyThumbprint": "e21803eafd1c294621f78bbbd1f393370a4722dd085d87a00f8a6608493d71e2",
+      "signatureAgent": "https://agent.example.test/keys.json",
+      "verifiedAt": "2026-01-15T12:00:01.000Z",
+      "signatureBaseHash": "c61906d74733a30467f7b53974d2c61f4b5a84b9b22d5b5d5d9e7e998b4dfa5f"
+    }
+  },
+  "payloadHash": "2bca8020e8c8de2c7e6d3cf79f164799524da3e55cf907db528128459cc79c31",
+  "payloadHashAlg": "HMAC-SHA256",
+  "consent": {
+    "present": false
+  },
+  "notification": [],
+  "prevReceiptHash": null,
+  "keyId": "sfk_98ff526191c2b5d8",
+  "signatureAlg": "Ed25519",
+  "signature": "218c69e4da806e600d8c2a6e1ba34ec60f4b58209254c093cb7efb23f8c54cf751f199ef7c7d204ac458bf055ef7ab648d3316968bcb00d5360fd10bcd42410f",
+  "unsigned": {
+    "receiptHash": "7faa5e8685f9da579b25c1593829e46b26be1aab38de366b69770a9c9d6602b4"
+  }
+}

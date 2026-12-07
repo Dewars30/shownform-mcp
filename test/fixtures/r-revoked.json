@@ -1,0 +1,40 @@
+{
+  "spec": "shownform-receipt/1",
+  "receiptId": "01JZZZZZZZZZZZZZZZZZZZZR98",
+  "submissionId": "01JZZZZZZZZZZZZZZZZZZZZS98",
+  "formId": "01JZZZZZZZZZZZZZZZZZZZZF01",
+  "tenantId": "01JZZZZZZZZZZZZZZZZZZZZA01",
+  "receivedAt": "2026-01-06T12:00:00.000Z",
+  "actor": {
+    "type": "human",
+    "channel": "html",
+    "id": null
+  },
+  "payloadHash": "9302f8b9ed8eb5ff1b1467ef91b2f63489c7ec0453829d29f9c4348cca9cb814",
+  "payloadHashAlg": "HMAC-SHA256",
+  "consent": {
+    "present": true,
+    "textHash": "e171135c9bc86a6a36e995a15bb9f82f1212ad1e1e0397e60ef31ff568d388d5",
+    "version": "v1",
+    "source": "submitted",
+    "hashAlg": "HMAC-SHA256"
+  },
+  "notification": [
+    {
+      "channel": "local-file",
+      "destinationFingerprint": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "accepted": true,
+      "provider": "mail-stub",
+      "providerResponseCode": "written",
+      "detail": null,
+      "at": "2026-01-15T12:09:00.500Z"
+    }
+  ],
+  "prevReceiptHash": null,
+  "keyId": "sfk_3448c7363b4e048b",
+  "signatureAlg": "Ed25519",
+  "signature": "a6aa583d7aca774bc8c928861234e2791d86faa3ce580f0957b67f468ef3112fce73cec098e7fcb7ada5d294b867026f4f73799e0a78db3fd6dc319be2822700",
+  "unsigned": {
+    "receiptHash": "b23b2027f8f6542d47ad567e36f78835b21316d2dff7d17e917093f775be7163"
+  }
+}
