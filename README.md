@@ -17,6 +17,16 @@ ShownForm's offline CLI uses, included under `src/receipt/`.
 Listed in the official MCP Registry as `com.shownform/mcp` and on
 [Glama](https://glama.ai/mcp/servers/Dewars30/shownform-mcp).
 
+## Try it on Glama
+
+Before installing, you can look the server over on its
+[Glama listing](https://glama.ai/mcp/servers/Dewars30/shownform-mcp):
+
+- browse the nine tools with their descriptions and annotations, and check the
+  server's quality score
+- test it online in [MCP Inspector](https://glama.ai/mcp/inspector); calls reach
+  ShownForm only with your own agent key (step 1 below)
+
 ## Install
 
 You need Node.js 22 or newer and a ShownForm account (free plan works).
