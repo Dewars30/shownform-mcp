@@ -2,9 +2,14 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.shownform/mcp",
   "title": "ShownForm",
-  "description": "Submit forms from an AI agent and get a signed, verifiable receipt for every submission.",
-  "websiteUrl": "https://shownform.com/docs",
+  "description": "Create and submit forms from an AI agent with signed, verifiable submission receipts.",
+  "websiteUrl": "https://shownform.com/docs/mcp",
   "version": "0.2.0",
+  "repository": {
+    "url": "https://github.com/Dewars30/shownform-mcp",
+    "source": "github",
+    "id": "1487597621"
+  },
   "packages": [
     {
       "registryType": "npm",
@@ -23,6 +28,22 @@
           "name": "SHOWNFORM_API_URL",
           "description": "API base URL; defaults to https://api.shownform.com",
           "isRequired": false,
+          "format": "string"
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.shownform.com/v1/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token using a scoped sfa_ agent key minted in the ShownForm dashboard",
+          "isRequired": true,
+          "isSecret": true,
+          "placeholder": "Bearer sfa_...",
           "format": "string"
         }
       ]
