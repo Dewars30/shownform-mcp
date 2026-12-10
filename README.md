@@ -22,7 +22,7 @@ Listed in the official MCP Registry as `com.shownform/mcp` and on
 Before installing, you can look the server over on its
 [Glama listing](https://glama.ai/mcp/servers/Dewars30/shownform-mcp):
 
-- browse the nine tools with their descriptions and annotations, and check the
+- browse the twelve tools with their descriptions and annotations, and check the
   server's quality score
 - test it online in [MCP Inspector](https://glama.ai/mcp/inspector); calls reach
   ShownForm only with your own agent key (step 1 below)
@@ -99,6 +99,18 @@ a form's active consent and is not marked non-destructive.
 Remote hosts can also connect over Streamable HTTP at
 `https://api.shownform.com/v1/mcp` using the same `Authorization: Bearer sfa_…`
 header.
+
+## Agent Skill (SKILL.md)
+
+Install ShownForm's coding-agent instructions (form provisioning, consent HTML
+invariants, and receipt verification) directly into Claude Code, Cursor, Codex,
+or other `SKILL.md`-compatible agents:
+
+```sh
+npx skills add Dewars30/shownform-mcp
+```
+
+Or read the raw skill document directly at `https://shownform.com/skill.md`.
 
 ### About `verify_receipt`
 
