@@ -75,6 +75,9 @@ returns the API's own 403 unchanged.
 
 | Tool                       | What it does                                                                                                                                                |
 | -------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `list_forms`               | Lists forms visible to the agent key (`formId`, template, active consent version).                                                                          |
+| `create_form`              | Creates a new form (and optional initial consent version) and returns its `sfak_` HTML access key and copy-paste HTML form (`forms:write:*`).               |
+| `get_embed_snippet`        | Fetches a form's submit-only `sfak_` access key, submit endpoint, and ready-to-paste HTML form (`read` or `forms:write`).                                   |
 | `submit_form`              | Files a submission and returns the signed `receipt`, `receiptUrl` and a `summaryForUser` line. Retry-safe: reuse `idempotencyKey` to get the original back. |
 | `list_submissions`         | A form's submissions, newest first (`limit`, `offset`).                                                                                                     |
 | `get_submission`           | One submission with its receipt. Submitted values are fenced off as untrusted (see below).                                                                  |
@@ -92,6 +95,10 @@ Every tool declares an output schema and MCP annotations. Read tools are
 marked read-only, idempotent and closed-world. `submit_form` is open-world
 because it can notify the form's owner. `register_consent_version` can replace
 a form's active consent and is not marked non-destructive.
+
+Remote hosts can also connect over Streamable HTTP at
+`https://api.shownform.com/v1/mcp` using the same `Authorization: Bearer sfa_…`
+header.
 
 ### About `verify_receipt`
 

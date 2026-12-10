@@ -110,11 +110,14 @@ type ToolResult = {
 };
 
 const TOOL_NAMES = [
+  "create_form",
+  "get_embed_snippet",
   "get_form_card",
   "get_receipt",
   "get_receipt_proof",
   "get_submission",
   "list_consent_versions",
+  "list_forms",
   "list_submissions",
   "register_consent_version",
   "submit_form",
@@ -122,7 +125,7 @@ const TOOL_NAMES = [
 ];
 
 describe("shownform-mcp over stdio", () => {
-  it("exposes nine annotated tools with output schemas, none taking a file parameter", async () => {
+  it("exposes twelve annotated tools with output schemas, none taking a file parameter", async () => {
     const { tools } = await (await mcp()).listTools();
     expect(tools.map((t) => t.name).sort()).toEqual(TOOL_NAMES);
     const banned = new Set(["attachment", "attachments", "file", "filename", "path"]);
